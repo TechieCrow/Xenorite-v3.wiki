@@ -1,13 +1,13 @@
-Ingots:
+[[Ingots]]
 
 
-Tools:
+[[Tools]]
 
 
-Weapons:
+[[Weapons]]
 
 
-Armour:
+[[Armour]]
 
 
-Specific Items:
+[[Specific Items]]
