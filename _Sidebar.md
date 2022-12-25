@@ -11,3 +11,7 @@
 - [[Ores]]
 - [[Decoration Blocks]]
 - [[Specific Blocks]]
+
+[[Mobs]]
+- [[Monsters]]
+- [[Animals]]
