@@ -9,5 +9,5 @@
 
 [[Blocks]]
 - [[Ores]]
-- [[Decoration blocks]]
-- [[Specific blocks]]
+- [[Decoration Blocks]]
+- [[Specific Blocks]]
