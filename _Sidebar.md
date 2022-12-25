@@ -1,4 +1,5 @@
-[[Items]]
+[[Home]]
+-- [[Items]]
 - [[Ingots]]
 - [[Tools]]
 - [[Weapons]]
