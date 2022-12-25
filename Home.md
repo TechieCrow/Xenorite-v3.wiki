@@ -1,5 +1,5 @@
 Welcome to the Xenorite-v3 wiki!
 
-This wiki is more of a collection of explnation on how each item, block and entity works, if you do not want to spoil the mod experience and want to figure things out on your own, ignore this wiki and just play the mod.
+This wiki is more of a collection of explanation on how each item, block and entity works, if you do not want to spoil the mod experience and want to figure things out on your own, ignore this wiki and just play the mod.
 
 LINKS to other stuff
