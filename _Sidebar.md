@@ -1,6 +1,6 @@
 [[Items]]
 - [[Ingots]]
-- [[[Tools]]
+- [[Tools]]
 - [[Weapons]]
 - [[Armour]]
-- [[[Specific Items]]
+- [[Specific Items]]
