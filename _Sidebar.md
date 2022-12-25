@@ -1,5 +1,5 @@
 [[Home]]
--- [[Items]]
+- - [[Items]]
 - [[Ingots]]
 - [[Tools]]
 - [[Weapons]]
