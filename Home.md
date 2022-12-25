@@ -17,3 +17,5 @@ This wiki is more of a collection of explanation on how each item, block and ent
 [[Mobs]]
 - [[Monsters]]
 - [[Animals]]
+
+[[Patchouli]]
